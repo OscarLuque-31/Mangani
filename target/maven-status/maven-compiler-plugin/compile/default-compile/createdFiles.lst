@@ -1,0 +1,14 @@
+service\MangaService.class
+core\Mangani.class
+options\ConfigOption.class
+commands\DownloadCommand.class
+utils\Helps.class
+options\MangaOption.class
+options\Option.class
+commands\InfoCommand.class
+dto\MangaSearchResponse.class
+dto\Chapter.class
+commands\Command.class
+dto\Manga.class
+dto\Page.class
+commands\SearchCommand.class
